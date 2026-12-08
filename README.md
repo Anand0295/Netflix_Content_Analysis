@@ -44,3 +44,7 @@ Real-world catalog tables are messy: dates appear with leading whitespace, durat
 - Domain: Media and Entertainment Analytics
 
 This dataset is ideal for learners practicing messy data cleaning and visual storytelling in Python.
+
+## Live App
+
+[Netflix Content Analysis (Streamlit)](https://netflixcontentanalysis-bxazyje8qjwu6hdwpixw5m.streamlit.app)
